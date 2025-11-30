@@ -1,7 +1,3 @@
-
-## README.md
-
-```markdown
 # Medical Abstracts Text Classification
 
 This project implements a machine learning pipeline for classifying medical abstracts into 5 different medical conditions using the Medical Abstracts TC Corpus dataset.
@@ -64,3 +60,4 @@ python scripts/4_predict.py
 }
 ```
 ```
+
